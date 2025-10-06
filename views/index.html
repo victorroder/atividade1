@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo</title>
+</head>
+<body>
+    <h1>Catálogo de Posts</h1>
+    <ul>
+    {% for post in posts %}
+        <li><a href="/post/{{ post.id }}">{{ post.title }}</a></li>
+    {% endfor %}
+    </ul>
+</body>
+</html>
